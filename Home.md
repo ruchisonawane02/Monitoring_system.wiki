@@ -33,5 +33,6 @@ Application code will be hosted in in a repository
 Team project members:
 Ruchi Sonawane: SW Developer
 
+HW configurations changes pushed to main branch
 Schedule Page
 https://github.com/users/ruchisonawane02/projects/2/views/1
