@@ -37,4 +37,5 @@ HW configurations changes pushed to main branch
 Schedule Page
 https://github.com/users/ruchisonawane02/projects/2/views/1
 Results:
-<img width="600" height="355" alt="image" src="https://github.com/user-attachments/assets/d63335fd-949c-4b41-beb0-ae17cd613351" />
+<img width="749" height="451" alt="image" src="https://github.com/user-attachments/assets/3a60b6e4-262d-41cc-b0a4-24fcb4d89b8e" />
+
