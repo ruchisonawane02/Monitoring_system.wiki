@@ -16,6 +16,11 @@ IR LED-->From department
 Open Source Projects Used
 NA
 
+Student Video Demos:
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ab7620c2-0542-4b3d-bb3e-f8ebdc3688c9" />
+
+
 Previously Discussed Content
 NA
 
